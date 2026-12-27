@@ -1,0 +1,63 @@
+{
+  "item": {
+    "id": "979841460831",
+    "restype": "watchface",
+    "name": "小鳄鱼爱洗澡",
+    "description": "经典物理解谜游戏《小鳄鱼爱洗澡》现已适配小米手环！指尖轻划，挖开泥土引导水流；绕过障碍与污染，把清凉的水引进浴缸。每关收集三只橡皮鸭，解锁更多趣味关卡。专为手环竖屏小屏优化的大按钮 UI，单手点按即玩。抬腕开局，随时随地畅玩！\n·挖掘引水:手指划过土层开辟水道,借助重力与落差,把清水一路引进小鳄鱼的浴缸。\n·水源机关:清水、毒水各有特性,合理分流、隔离污染,才能安全送达。\n·橡皮鸭收集:每关藏有三只小鸭子,全部集齐可解锁额外关卡与成就。\n·关卡丰富:从浴室到下水道,多层立体地图、难度循序渐进,越往后越烧脑。",
+    "preview": [
+      "media/56036.jpg",
+      "media/56035.jpg",
+      "media/56034.jpg",
+      "media/56039.png",
+      "media/56032.jpg",
+      "media/56031.jpg",
+      "media/56033.jpg",
+      "media/56038.png",
+      "media/56037.png"
+    ],
+    "icon": "media/56185.webp",
+    "cover": "media/56152.jpg",
+    "author": [
+      {
+        "name": "chenchen63",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10": {
+      "version": "1.0.0",
+      "file_name": "downloads/Band10-3.1.33-INSTALL-TEST.bin",
+      "versionCode": 65536
+    },
+    "xmb10nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/Band10-3.1.33-INSTALL-TEST.bin",
+      "versionCode": 65536
+    },
+    "xmb10p": {
+      "version": "1.0.0",
+      "file_name": "downloads/10Pro-3.101.043-INSTALL-FIX.bin",
+      "versionCode": 65536
+    },
+    "xmb9": {
+      "version": "1.0.0",
+      "file_name": "downloads/Band9-3.1.35-INSTALL-TEST.bin",
+      "versionCode": 65536
+    },
+    "xmb9p": {
+      "version": "1.10.0",
+      "file_name": "downloads/9Pro-3.1.190.bin",
+      "versionCode": 68096
+    },
+    "xmrw6": {
+      "version": "1.0.0",
+      "file_name": "downloads/RW6-3.100.043-LAUNCH-TEST.bin",
+      "versionCode": 65536
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
